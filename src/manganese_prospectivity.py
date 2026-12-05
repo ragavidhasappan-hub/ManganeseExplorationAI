@@ -10,10 +10,10 @@ data = pd.read_csv(input_file)
 
 # Assign preliminary exploration priority
 def assign_priority(row):
-    if row["Anomaly"] == -1:
-        return "High"
-    elif row["Cluster"] in [1, 3]:
+    if row["Cluster"] in [1, 3]:
         return "Medium"
+    elif row["Anomaly"] == -1:
+        return "High"
     else:
         return "Low"
 
