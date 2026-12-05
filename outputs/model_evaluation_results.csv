@@ -1,0 +1,7 @@
+Metric,Value
+Silhouette Score,0.4837960644060093
+Davies-Bouldin Index,0.6995187364561875
+Calinski-Harabasz Index,42682.71398804834
+Normal Samples,38000.0
+Anomalous Samples,2000.0
+Anomaly Percentage,5.0

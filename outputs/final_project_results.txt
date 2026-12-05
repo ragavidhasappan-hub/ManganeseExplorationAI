@@ -1,0 +1,55 @@
+=================================================================
+AI-BASED MANGANESE EXPLORATION PROJECT
+CONSOLIDATED RESULTS SUMMARY
+=================================================================
+
+1. DATASET INFORMATION
+Total samples: 40000
+Satellite data: Sentinel-2
+Spectral bands: B02, B03, B04, B08, B11, B12
+Coordinate reference system: EPSG:32645
+Pixel resolution: 10 metres
+
+2. MACHINE LEARNING METHODS
+K-Means Clustering
+Principal Component Analysis (PCA)
+Isolation Forest Anomaly Detection
+
+3. EXPLORATION PRIORITY DISTRIBUTION
+High: 2000 samples (5.00%)
+Medium: 0 samples (0.00%)
+Low: 38000 samples (95.00%)
+
+4. MODEL EVALUATION
+Silhouette Score: 0.4837960644060093
+Davies-Bouldin Index: 0.6995187364561875
+Calinski-Harabasz Index: 42682.71398804834
+Normal Samples: 38000.0
+Anomalous Samples: 2000.0
+Anomaly Percentage: 5.0
+
+5. GEOGRAPHICAL INFORMATION
+Mapped coordinates: 40000
+Longitude range: 85.054496 to 86.128468
+Latitude range: 21.603881 to 22.604593
+
+6. GENERATED PROJECT OUTPUTS
+outputs/manganese_prospectivity.png: Available
+outputs/manganese_prospectivity_comparison.png: Available
+outputs/manganese_prospectivity_sample_points.tif: Available
+outputs/model_evaluation_results.csv: Available
+outputs/model_evaluation_chart.png: Available
+outputs/geographical_priority_summary.csv: Available
+outputs/high_priority_locations.csv: Available
+outputs/manganese_prospectivity_geographical_map.png: Available
+outputs/high_priority_spatial_distribution.png: Available
+
+7. PROJECT LIMITATIONS
+Exploration priorities are preliminary spectral and anomaly indicators, not confirmed manganese deposits.
+Independent geological data, field surveys and laboratory validation are required.
+The anomaly proportion reflects the configured Isolation Forest contamination parameter.
+The geographical sample map represents sampled pixels, not a complete classification of every raster pixel.
+
+=================================================================
+CONSOLIDATED RESULTS SUMMARY COMPLETED
+=================================================================
